@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora do Gui</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./imagem/favicon.png" type="image/x-icon"> 
+</head>
+<body>
+   
+    <!--container principal da calculadora-->
+    <div class="Calculadora">
+        <!--tela que aparece os meus resultados-->
+        <input type="text" id="tela" disabled>
+        
+        <!--area que contem as linhas de botôes-->
+        <div class="botoes"> 
+
+            <!--primeira linha de botôes-->
+            <div class="linha-botoes">
+                <button class="botao-limpar" onclick="limparTela()">C</button>
+                <button class="operador" onclick="adicionarValor('/')">/</button>
+                <button class="operador" onclick="adicionarValor('*')">x</button>
+                <button class="delete" onclick="apagarUltimo()">Del</button>
+            </div>
+
+            <!--segunda linha-->
+            <div class="linha-botoes">
+                <button onclick="adicionarValor('7')">7</button>
+                <button onclick="adicionarValor('8')">8</button>
+                <button onclick="adicionarValor('9')">9</button>
+                <button class="operador" onclick="adicionarValor('-')">-</button>
+            </div>
+
+            <!--terceira linha-->
+            <div class="linha-botoes">
+                <button onclick="adicionarValor('4')">4</button>
+                <button onclick="adicionarValor('5')">5</button>
+                <button onclick="adicionarValor('6')">6</button>
+                <button class="operador" onclick="adicionarValor('+')">+</button>
+            </div>
+
+            <!--quarta linha-->
+            <div class="linha-botoes">
+                <button onclick="adicionarValor('1')">1</button>
+                <button onclick="adicionarValor('2')">2</button>
+                <button onclick="adicionarValor('3')">3</button>
+                <button class="botao-igual" onclick="calcularResultado()">=</button>
+            </div>
+
+            <!--quinta linha-->
+            <div class="linha-botoes">
+                <button class="botao-zero" onclick="adicionarValor('0')">0</button>
+                <button onclick="adicionarValor('.')">.</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+</html>

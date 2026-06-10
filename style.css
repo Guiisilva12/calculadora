@@ -1,0 +1,137 @@
+/*import da fonte*/
+
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Ole&display=swap');
+
+/*reset basico*/
+*{
+    margin: 0%;
+    box-sizing: border-box;
+    padding: 0%;
+}
+
+/*mexe em todo o corpo do site*/
+body{
+    background-image: url(./imagem/fcb.png);
+
+    height: 100vh; /*view 100% da tela do dispositivo*/
+    
+    display: flex; /*ativa o flex*/
+    justify-content: center;
+    align-items: center;
+}
+
+/*mexe no container calculadora*/
+.Calculadora{
+    background-color: #EDBB00;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /*espaço entre os itens*/
+    padding: 25px;
+    width: 320px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px;
+    
+ 
+}
+
+/*TELA (onde aparece os numeros)*/
+#tela{
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    padding: 10px;
+    background-color: #FFFFFF;
+    border: none; /*tira a linha de contorno*/
+    border-radius: 10px;
+    text-align: right;
+    color: #DB0030;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 1.25);
+
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+/*container de todos os botôes*/
+.botoes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/*ajusto as linhas de botoes*/
+.linha-botoes{
+    display: flex;
+    gap: 15px;
+}
+ /*mexo exatamente nos botoes*/
+button{
+    flex: 1; /**/
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    color: #004D98;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);   
+    transition: all 0,2s ease;
+    
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+
+/*Efeito nos botoes*/
+button:hover{
+    background-color: #f2f2f2f2 ;
+    transform: translateY(-2px);
+}
+
+/*efeito ao clicar nos botoes*/
+button:active{
+    transform: scale(0.99);
+}
+
+.operador{
+    background-color: #A50044;
+    color: #FFED02;
+}
+
+.operador:hover{
+    background-color: #6e012f;
+}
+
+.botao-limpar, .delete{
+    background-color: #004D98;
+    color: #FFFFFF ;
+}   
+
+.botao-limpar:hover{
+    background-color: #042e57;
+}
+
+.delete:hover{
+    background-color: #042e57;
+}
+
+.botao-igual{
+    background-color: #004D98;
+    color: #FFFFFF;
+}
+
+.botao-igual:hover{
+    background-color: #042e57;
+}
+
+.botao-zero{    
+    flex: 10;
+}
+
+@media(max-width:1080px){
+    body{
+        background-position: center
+    } ;
+}
+
+
